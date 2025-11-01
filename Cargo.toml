@@ -1,0 +1,24 @@
+[package]
+name = "bliss-post-backend"
+version = "0.1.0"
+edition = "2024"
+
+[workspace]
+members = ["database"]
+
+[dependencies]
+axum = "0.8.6"
+bcrypt = "0.17.1"
+diesel = "2.3.2"
+dotenv = "0.15.0"
+dotenvy = "0.15"
+hyper = "1.7.0"
+jsonwebtoken = { version = "10", features = ["rust_crypto"] }
+serde = {version = "1.0.228", features = ["derive"]}
+tokio = {version = "1.48.0", features = ["full"]}
+database = {path ="database"}
+async-trait = "0.1.89"
+thiserror = "2.0.17"
+diesel-autoincrement-new-struct = "0.1.1"
+anyhow = "1.0.100"
+chrono ="*"
